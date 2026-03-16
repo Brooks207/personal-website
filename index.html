@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Binghao Ye — Math & CS @ Georgia Tech. AI, machine learning, and world models." />
+  <title>Binghao Ye</title>
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/glass.css" />
+
+  <!-- SVG filter: frosted glass distortion -->
+  <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <defs>
+      <filter id="glass-distort" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.018 0.025"
+          numOctaves="2" seed="3" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise"
+          scale="4" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <filter id="glow">
+        <feGaussianBlur stdDeviation="8" result="blur"/>
+        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+  </svg>
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-initials">BY</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div id="cursor" aria-hidden="true"></div>
+  <div id="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Scroll progress -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Mesh background -->
+  <div class="mesh-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="glass-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <span class="nav-logo">BY</span>
+      <ul class="nav-links">
+        <li><a href="#about"     class="nav-link magnetic">About</a></li>
+        <li><a href="#skills"    class="nav-link magnetic">Skills</a></li>
+        <li><a href="#projects"  class="nav-link magnetic">Projects</a></li>
+        <li><a href="#interests" class="nav-link magnetic">Interests</a></li>
+        <li><a href="#contact"   class="nav-link magnetic">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="hero">
+    <div class="glass-orb orb-hero" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="avatar-wrap">
+        <img src="src/avatar.png" alt="Binghao Ye" class="avatar" width="110" height="110" />
+      </div>
+
+      <div class="glass-badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        Georgia Tech · Class of 2029
+      </div>
+
+      <h1 class="hero-name" aria-label="Binghao Ye">
+        <span class="word-reveal" style="--d:0.05s">Binghao</span>
+        <span class="word-reveal" style="--d:0.18s">Ye</span>
+      </h1>
+
+      <p class="hero-title word-reveal" style="--d:0.32s">
+        Mathematics &amp; Computer Science
+      </p>
+
+      <p class="hero-tagline">
+        <span class="word-reveal" style="--d:0.44s">Building the foundations</span>
+        <span class="word-reveal" style="--d:0.54s">for intelligent systems —</span>
+        <span class="word-reveal" style="--d:0.64s">one equation at a time.</span>
+      </p>
+
+      <div class="hero-cta word-reveal" style="--d:0.76s">
+        <a href="#about"   class="btn-glass">Explore</a>
+        <a href="#contact" class="btn-glass-ghost">Contact</a>
+        <a href="https://drive.google.com/file/d/1H2oML0E90EGsEXSA9GqJo6tjer3oCKJU/view?usp=sharing"
+           target="_blank" rel="noopener noreferrer" class="btn-glass-ghost">Resume ↗</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head slide-up">
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass-card about-card slide-left" style="--sd:0s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="card-icon">🎓</div>
+          <h3>Education</h3>
+          <p><strong>Georgia Institute of Technology</strong> · B.S. Mathematics &amp; Computer Science · Class of 2029</p>
+          <div class="edu-meta">
+            <span class="edu-badge">GPA 4.0</span>
+            <span class="edu-badge edu-badge-gold">🏅 Collective Impact of Creative Technology Scholar</span>
+          </div>
+          <div class="edu-courses">
+            <div class="course-label">Coursework</div>
+            <div class="course-list">
+              <span class="tag">MATH 1554 Linear Algebra</span>
+              <span class="tag">MATH 2551 Multivariable Calculus</span>
+              <span class="tag">CS 1332 Data Structures &amp; Algorithms</span>
+              <span class="tag">CS 2740 Foundations of Math &amp; Computing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card about-card slide-up" style="--sd:0.1s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="card-icon">🌏</div>
+          <h3>Background</h3>
+          <p>Originally from <strong>China</strong>, I bring an international perspective to problem-solving. The convergence of rigorous mathematical theory and applied computation drives my academic journey.</p>
+        </div>
+
+        <div class="glass-card about-card slide-right" style="--sd:0.2s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="card-icon">🚀</div>
+          <h3>Vision</h3>
+          <p>My long-term research ambition is the development of <strong>world models</strong> — AI systems capable of rich, generalizable understanding of the physical world through planning and causal reasoning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-head slide-up">
+        <h2 class="section-title">Skills</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="glass-card skill-card slide-left" style="--sd:0s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="skill-header">
+            <span class="skill-icon">💻</span>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">C#</span>
+            <span class="skill-tag">HTML</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card slide-up" style="--sd:0.08s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="skill-header">
+            <span class="skill-icon">🧠</span>
+            <h3>ML &amp; Data</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag-accent">PyTorch</span>
+            <span class="skill-tag skill-tag-accent">NumPy</span>
+            <span class="skill-tag skill-tag-accent">Pandas</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card slide-up" style="--sd:0.16s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="skill-header">
+            <span class="skill-icon">⚛️</span>
+            <h3>Frontend &amp; Web</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Vue.js</span>
+            <span class="skill-tag">Node.js</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-card slide-right" style="--sd:0.24s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="skill-header">
+            <span class="skill-icon">🎨</span>
+            <h3>Creative Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag-purple">Unity</span>
+            <span class="skill-tag skill-tag-purple">Unreal Engine 5</span>
+            <span class="skill-tag skill-tag-purple">Blender</span>
+            <span class="skill-tag skill-tag-purple">Maya</span>
+            <span class="skill-tag skill-tag-purple">Figma</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head slide-up">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">Things I have built</p>
+      </div>
+
+      <div class="project-grid">
+        <div class="glass-card project-card slide-up" style="--sd:0s">
+          <div class="card-glow" aria-hidden="true"></div>
+
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag tag-role">Main Designer &amp; Programmer</span>
+              <span class="tag tag-type">Team Research</span>
+            </div>
+            <a href="https://focus-quest-ni8f.vercel.app/" target="_blank" rel="noopener noreferrer"
+               class="project-link" aria-label="Open FocusQuest live demo">
+              ↗
+            </a>
+          </div>
+
+          <h3 class="project-title">FocusQuest</h3>
+          <p class="project-subtitle">Gamified Productivity &amp; To-Do System</p>
+
+          <p class="project-desc">
+            A productivity app that bridges real-world tasks with in-game progression —
+            representing tasks, projects, and habits as game objects to make deep work
+            feel rewarding. Built to explore scalable game-driven task systems.
+          </p>
+
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">🎮</span>
+              <div>
+                <div class="highlight-title">Task Abstraction Layer</div>
+                <div class="highlight-desc">Maps productivity data directly to game mechanics — completions trigger XP, rewards, and inventory updates.</div>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">⚙️</span>
+              <div>
+                <div class="highlight-title">State-Based Update Pipeline</div>
+                <div class="highlight-desc">Event-driven architecture propagates task changes to progression and reward systems in real time.</div>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🧩</span>
+              <div>
+                <div class="highlight-title">Modular Architecture</div>
+                <div class="highlight-desc">Decoupled components for tasks, progression, and inventory enable independent scaling of each system.</div>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://focus-quest-ni8f.vercel.app/" target="_blank" rel="noopener noreferrer"
+             class="project-cta">
+            View Live Demo <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <!-- CS 2740 Calligraphy Project -->
+        <div class="glass-card project-card slide-up" style="--sd:0.12s">
+          <div class="card-glow" aria-hidden="true"></div>
+
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag tag-ongoing">Ongoing Research</span>
+              <span class="tag tag-type">CS 2740 · Georgia Tech</span>
+            </div>
+            <div class="project-collab">w/ Wentao Ma</div>
+          </div>
+
+          <h3 class="project-title">Chinese Calligraphy Style Classifier</h3>
+          <p class="project-subtitle">Content-Independent Script Recognition under Degraded Conditions · PyTorch · CV</p>
+
+          <p class="project-desc">
+            Can a deep learning model identify a calligraphy script tradition from a fragment of a single stroke?
+            This research answers yes — building a PyTorch vision system that classifies five major Chinese script styles
+            (Seal, Clerical, Regular, Running, and Cursive) purely from <em>partial, occluded, or degraded</em> character patches,
+            without access to the full character. The key insight: stylistic identity is encoded in local stroke geometry,
+            not global character structure — a finding with direct implications for digitizing damaged historical artifacts.
+          </p>
+
+          <div class="project-stats">
+            <div class="stat-item">
+              <span class="stat-value">108K+</span>
+              <span class="stat-label">Images Collected</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">433K</span>
+              <span class="stat-label">Training Patches</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">98%</span>
+              <span class="stat-label">Peak Accuracy</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">5</span>
+              <span class="stat-label">Script Styles</span>
+            </div>
+          </div>
+
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">✂️</span>
+              <div>
+                <div class="highlight-title">Patch-Based Classification — Core Innovation</div>
+                <div class="highlight-desc">Each image is quartered into four spatial patches before training, forcing the model to infer style from local stroke cues alone. This deliberate integrity-breaking step is what makes the system applicable to real-world fragmentary manuscripts — not just clean, complete characters.</div>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🏛️</span>
+              <div>
+                <div class="highlight-title">Degradation-Aware Training</div>
+                <div class="highlight-desc">Training data simulates occlusion and stroke damage found in ancient steles, stone rubbings, and archaeological inscriptions — bridging the gap between controlled academic benchmarks and real archival conditions.</div>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">📈</span>
+              <div>
+                <div class="highlight-title">93–98% Accuracy · Stable Convergence</div>
+                <div class="highlight-desc">Cross-entropy loss converges within 20 epochs across 433K patches (80/20 split). Seal, Clerical, Regular, and Cursive scripts all exceed 95% accuracy. Running Script plateaus near 90% — a result that itself reveals a meaningful property of that style's high morphological variability.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-applications">
+            <span class="app-label">Impact</span>
+            <span class="tag">Manuscript Digitization</span>
+            <span class="tag">Heritage Restoration</span>
+            <span class="tag">Cultural AI</span>
+            <span class="tag">Historical NLP</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Interests ===== -->
+  <section class="section" id="interests">
+    <div class="container">
+      <div class="section-head slide-up">
+        <h2 class="section-title">Research Interests</h2>
+        <p class="section-subtitle">Areas I am actively studying and exploring</p>
+      </div>
+
+      <div class="interests-grid">
+        <div class="glass-card interest-card slide-left" style="--sd:0s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="interest-header">
+            <span class="interest-icon">🧠</span>
+            <h3>World Models</h3>
+          </div>
+          <p>Developing AI systems with rich internal representations — enabling autonomous planning, causal reasoning, and generalization far beyond training distributions.</p>
+          <div class="interest-tags">
+            <span class="tag">RSSM</span><span class="tag">Dreamer</span><span class="tag">Embodied AI</span>
+          </div>
+        </div>
+
+        <div class="glass-card interest-card slide-right" style="--sd:0.1s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="interest-header">
+            <span class="interest-icon">📐</span>
+            <h3>Mathematical Foundations</h3>
+          </div>
+          <p>Grounding machine learning in rigorous theory — probability, linear algebra, optimization, and topology as first-principles tools for understanding intelligence.</p>
+          <div class="interest-tags">
+            <span class="tag">Optimization</span><span class="tag">Probability</span><span class="tag">Topology</span>
+          </div>
+        </div>
+
+        <div class="glass-card interest-card slide-left" style="--sd:0.2s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="interest-header">
+            <span class="interest-icon">⚡</span>
+            <h3>Deep Learning</h3>
+          </div>
+          <p>Exploring neural architectures and scaling laws — with a focus on understanding <em>why</em> deep networks generalize, not just that they do.</p>
+          <div class="interest-tags">
+            <span class="tag">Transformers</span><span class="tag">Representation</span><span class="tag">Generalization</span>
+          </div>
+        </div>
+
+        <div class="glass-card interest-card slide-right" style="--sd:0.3s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <div class="interest-header">
+            <span class="interest-icon">🤖</span>
+            <h3>Reinforcement Learning</h3>
+          </div>
+          <p>Studying how agents learn through interaction — from foundational RL theory to model-based methods leveraging world models for sample-efficient decision-making.</p>
+          <div class="interest-tags">
+            <span class="tag">Model-Based RL</span><span class="tag">Planning</span><span class="tag">Policy Optimization</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head slide-up">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-subtitle">Open to research collaborations, conversations, and opportunities</p>
+      </div>
+
+      <div class="contact-grid">
+        <a href="mailto:bye48@gatech.edu" class="glass-card contact-card slide-up magnetic" style="--sd:0s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <span class="contact-icon">✉️</span>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">bye48@gatech.edu</div>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/binghao-ye-5ab826378/" target="_blank" rel="noopener noreferrer"
+           class="glass-card contact-card slide-up magnetic" style="--sd:0.12s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <span class="contact-icon">💼</span>
+          <div>
+            <div class="contact-label">LinkedIn</div>
+            <div class="contact-value">Binghao Ye</div>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+
+        <a href="https://github.com/Brooks207" target="_blank" rel="noopener noreferrer"
+           class="glass-card contact-card slide-up magnetic" style="--sd:0.24s">
+          <div class="card-glow" aria-hidden="true"></div>
+          <span class="contact-icon">🐙</span>
+          <div>
+            <div class="contact-label">GitHub</div>
+            <div class="contact-value">Brooks207</div>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="glass-footer">
+    <p>© 2026 Binghao Ye &nbsp;·&nbsp; Georgia Institute of Technology</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
