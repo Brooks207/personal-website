@@ -293,6 +293,15 @@
   line-height: 1.02; margin-bottom: 0.5rem;
   display: flex; align-items: baseline; justify-content: center; gap: 0.35em;
 }
+/* Name fades in after loader */
+.hero-name {
+  opacity: 0;
+  animation: name-in 0.8s var(--ease-out) 1.6s forwards;
+}
+@keyframes name-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
 .hero-title {
   font-size: clamp(1rem, 2.5vw, 1.2rem); font-weight: 400;
   color: var(--text-2); letter-spacing: 0.01em; margin-bottom: 1.25rem;
