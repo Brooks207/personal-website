@@ -41,6 +41,24 @@ if (hasPointer && cursor && cursorDot) {
   });
 }
 
+// ── Nav: mobile hamburger toggle ─────────────────────────────────────────────
+const navToggle    = document.querySelector('.nav-toggle');
+const navLinksList = document.querySelector('.nav-links');
+if (navToggle && navLinksList) {
+  navToggle.addEventListener('click', () => {
+    const open = navLinksList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open);
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinksList.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinksList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰';
+    });
+  });
+}
+
 // ── Nav: scroll alpha ─────────────────────────────────────────────────────────
 const nav = document.querySelector('.glass-nav');
 window.addEventListener('scroll', () => {
